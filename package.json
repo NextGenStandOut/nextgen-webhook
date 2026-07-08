@@ -1,0 +1,13 @@
+{
+  "name": "nextgen-cancel-after-3-webhook",
+  "version": "1.0.0",
+  "description": "Auto-cancels NextGen STANDOUT Pay-in-3 subscriptions after 3 payments",
+  "main": "cancel-after-3-webhook.js",
+  "scripts": {
+    "start": "node cancel-after-3-webhook.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "stripe": "^16.8.0"
+  }
+}
