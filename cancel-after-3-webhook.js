@@ -35,7 +35,7 @@ const Stripe = require('stripe');
 // --- CONFIGURE THESE ---
 const STRIPE_SECRET_KEY = process.env.STRIPE_SECRET_KEY; // set in your host's env vars, not here
 const STRIPE_WEBHOOK_SECRET = process.env.STRIPE_WEBHOOK_SECRET; // set in your host's env vars, not here
-const PAY_IN_3_PRICE_ID = 'price_REPLACE_WITH_YOUR_PAY_IN_3_PRICE_ID';
+const PAY_IN_3_PRICE_ID = 'price_1TqxBkBBJIj4S9CC0SOjFxVG';
 const NUMBER_OF_CYCLES = 3;
 const BILLING_INTERVAL_MONTHS = 1; // matches "every 1 months" in your price
 // ------------------------
